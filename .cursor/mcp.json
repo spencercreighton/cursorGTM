@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "SF": {
+      "url": "https://api.salesforce.com/platform/mcp/v1/platform/sobject-reads",
+      "headers": {},
+      "auth": {
+        "CLIENT_ID": "3MVG95nWQGdmAiErq9xnLWgRKNl70XzmNOie7pTD0urMhaN8fWzPfpGMSPwMIKshBG8vp3bLwTYap92qZayeY"
+      }
+    }
+  }
+}
